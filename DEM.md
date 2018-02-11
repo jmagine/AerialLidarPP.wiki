@@ -4,8 +4,9 @@
 - This DEM is generated from a raster of point cloud data from LAS files to a GeoTIFF format.
 
 ### Example rendered GeoTIFF from USGS Survey of San Diego 
-`TODO`
-
+Buildings and Canopy       |    Bare Earth Model
+:-------------------------:|:-------------------------:
+![](https://github.com/ThisChessPlayer/LaserVision/blob/master/images/usgs-buildings-canopy-model.png?raw=true)  | ![](https://github.com/ThisChessPlayer/LaserVision/blob/master/images/usgs-bare-earth-model.png?raw=true)
 
 ### Install + Setup
 - Download and install a copy of [ArcMap](https://desktop.arcgis.com/en/). 
