@@ -1,7 +1,9 @@
 ### Digital Elevation Map (DEM)
-- Generated from the `las2dem.py` script from the `scripts/` folder.
+- ArcGis was our software of choice for rasterizing the raw LAS LiDAR point clouds.
+- A script was written using this software (`las2dem.py` from the `scripts/` folder).
 - Used in the pathfinding algorithm to avoid canopy, buildings and stay above a certain elevation of the ground.
 - This DEM is generated from a raster of point cloud data from LAS files to a GeoTIFF format.
+
 
 ### Example rendered GeoTIFF from USGS Survey of San Diego 
 Buildings and Canopy       |    Bare Earth Model
