@@ -1,1 +1,0 @@
-ArcGis was our software of choice for rasterizing the raw LAS LiDAR point clouds. 
