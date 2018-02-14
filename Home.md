@@ -1,5 +1,4 @@
-The goal of the LaserVision project is to be able to generate an aerial path for drones that not only avoids obstacles from the terrain, but also remains within close enough proximity of the ground that it can perform LiDAR scans. 
-
+Conventional plane surveying can be very expensive due to the overhead costs of contracting planes equipped with advanced sensing systems to fly over areas of interest. We present an autonomous path planner utilizing existing LiDAR scans of an area for low-altitude drones to minimize costs for aerial surveying. By flying closer to the ground, such a platform enables the usage of lower-cost sensors and greatly reduces the overhead cost of renting planes and pilots, while providing potentially higher resolution imaging than conventional plane surveying techniques. 
 ***
 
 The first step in this process is to use data already generated from aerial surveying to create an elevation map of the highest obstacles in each block of a grid (rasterizing the data). This is done by taking USGS data and processing it using ArcGis. More info about this step can be found on our [DEM Page](https://github.com/ThisChessPlayer/LaserVision/wiki/DEM).
