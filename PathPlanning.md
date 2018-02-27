@@ -5,4 +5,4 @@ Our path planning algorithm utilizes rasterized LiDAR data (highest elevation ma
 
 This is done through:
 1. Interpolating the waypoints across the terrain, adjusting their heights to be just over the surface map.
-2. Smoothing the waypoints upwards, such that the path is simplified, but will never collide with the terrain. As a secondary priority, the smoothing attempts to ensure that at all points, the vehicle will be able to stay within a certain proximity to the bare earth.
+2. Smoothing the waypoints upwards, such that the path is simplified and within the parameters of the vehicle, but will never collide with the terrain. As a secondary priority, the smoothing attempts to ensure that at all points, the vehicle will be able to stay within a certain proximity to the bare earth.
