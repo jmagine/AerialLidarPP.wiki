@@ -1,7 +1,7 @@
 The following is for Ubuntu-16.04 VM installation of the project on 03-16-18:
 
 Get project from GitHub:
-First navigate to appropriate folder. Then run:
+First navigate to where you would like to install the project files. Then run:
 * `git clone https://github.com/ThisChessPlayer/AerialLidarPP.git`
 
 Ensure python3 is installed by running the following. If not, install it.
